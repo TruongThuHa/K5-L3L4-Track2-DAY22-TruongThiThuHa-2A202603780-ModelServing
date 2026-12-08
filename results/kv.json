@@ -1,0 +1,70 @@
+{
+ "created": "2026-12-08T22:18:46+0700",
+ "engine": "calculator only",
+ "machine": {
+  "os": "Darwin 25.2.0",
+  "arch": "arm64",
+  "python": "3.12.16",
+  "chip": "Apple M2",
+  "ram_gb": 8
+ },
+ "ctx": 4096,
+ "calc": [
+  {
+   "config": "Qwen3-0.6B.json",
+   "layers": 28,
+   "heads": 16,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 114688.0,
+   "kib_per_token_f16": 112.0,
+   "mib_at_ctx_f16": 448.0,
+   "mib_at_32k_f16": 3584.0
+  },
+  {
+   "config": "Qwen3-1.7B.json",
+   "layers": 28,
+   "heads": 16,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 114688.0,
+   "kib_per_token_f16": 112.0,
+   "mib_at_ctx_f16": 448.0,
+   "mib_at_32k_f16": 3584.0
+  },
+  {
+   "config": "Qwen3-14B.json",
+   "layers": 40,
+   "heads": 40,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 163840.0,
+   "kib_per_token_f16": 160.0,
+   "mib_at_ctx_f16": 640.0,
+   "mib_at_32k_f16": 5120.0
+  },
+  {
+   "config": "Qwen3-4B.json",
+   "layers": 36,
+   "heads": 32,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 147456.0,
+   "kib_per_token_f16": 144.0,
+   "mib_at_ctx_f16": 576.0,
+   "mib_at_32k_f16": 4608.0
+  },
+  {
+   "config": "Qwen3-8B.json",
+   "layers": 36,
+   "heads": 32,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 147456.0,
+   "kib_per_token_f16": 144.0,
+   "mib_at_ctx_f16": 576.0,
+   "mib_at_32k_f16": 4608.0
+  }
+ ],
+ "server_checks": []
+}
