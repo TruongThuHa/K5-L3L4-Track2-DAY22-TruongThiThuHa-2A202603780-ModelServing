@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.10,
+ "min_same_top_pct": 85,
+ "max_vi_drop_pts": 3.4,
+ "why": "Trợ lý vận hành trả lời tài xế về giờ, mã đơn, tuyến đường: sai một chi tiết là giao nhầm hoặc trễ, nên chỉ cho bản nén tụt tối đa 1/30 câu tiếng Việt so với Q8_0; KLD ≤ 0,10 và trùng token đầu ≥ 85 % theo mức GV dùng cho model nhỏ, vì model 1.7B nhạy với lượng tử hoá hơn 8B."
 }
